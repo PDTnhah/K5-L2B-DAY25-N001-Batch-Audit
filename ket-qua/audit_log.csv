@@ -1,0 +1,47 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s01f29,p33,Car,2,P2,Y,E7,chinh,lot,Y,"pp_id 978, 7 m: box lệch khỏi đám điểm trên mặt bằng khoảng 0.3 m; cả lô dịch (+0.26; -0.28) m so với lô khác"
+lo1,s01f59,p32,Cyclist,2,P2,Y,E2,chinh,lot,Y,"pp_id 108, 16 m: đáy box nổi trên mặt đất (đo +0.61 m); tâm lệch về -y khoảng 0.4 m (E7)"
+lo1,s03f49,p21,Cyclist,2,P2,Y,E2,chinh,lot,Y,"pp_id 216, 14 m: đáy box nổi trên mặt đất (đo ground_z +0.62 m); tâm cũng lệch về -y khoảng 0.3 m (E7)"
+lo2,s02f22,p3,Cyclist,2,P2,Y,E3,chinh,lot,Y,lo2 không có pp_id; 21 m: camera thấy người + xe cao hơn box; h box 1.38 m (lô: trung vị 1.48 so với 1.75 các lô khác)
+lo2,s05f28,p28,Cyclist,2,P2,Y,E3,chinh,lot,Y,25 m: camera thấy người + xe cao hơn box; h box 1.38 m
+lo2,s05f28,p3,Cyclist,2,P2,Y,E3,chinh,lot,Y,22 m: camera thấy người + xe cao hơn box; h box 1.43 m
+lo3,s01f33,p23,Cyclist,2,P3,N,,,box,,Sàng lọc bằng script trên bản gốc. pp_id 802 lệch 153.6 độ so với Car gần nhất. Chưa có bản ghi lượt mở.
+lo3,s03f14,p25,Cyclist,2,P3,N,,,box,,Sàng lọc bằng script trên bản gốc. pp_id 787 lệch 177.3 độ so với Car gần nhất. Chưa có bản ghi lượt mở.
+lo3,s05f24,p13,Pedestrian,2,P3,N,E2,,box,,Cờ script trên bản gốc. pp_id 319 có đáy thấp hơn mặt đất ước lượng 0.717 m. Chưa có bản ghi lượt mở.
+lo4,s02f27,p9,Car,2,P3,N,,,box,,Sàng lọc theo Bảng 4.3 trên bản gốc. pp_id 324 có bề rộng 1.492 m. Chưa có bản ghi lượt mở.
+lo4,s03f52,p15,Car,2,P3,N,,,box,,Sàng lọc theo Bảng 4.3 trên bản gốc. pp_id 31 có bề rộng 1.545 m. Chưa có bản ghi lượt mở.
+lo4,s03f52,p17,Cyclist,2,P3,N,E2,,box,,Cờ script trên bản gốc. pp_id 647 có đáy cao hơn mặt đất ước lượng 0.834 m. Chưa có bản ghi lượt mở.
+lo5,s01f18,p21,Pedestrian,2,P4,Y,E6,nang,le,N,pp_id=487 score 0.22; 111 diem; cot manh bat dau 1.0 m tren mat dat (bi bui cay che) len toi 3.5-5 m -> than cay; cam01 phia phai chi co bui cay va than cay son trang; day box -1.07 vs dat -1.79 (bay 0.72 m); L 1.17 > 0.9
+lo5,s01f18,p26,Car,2,P4,Y,OK,,,N,pp_id=77 score 0.95; doi chung; 2118 diem lap day box; day -1.63 vs dat ~-1.8 (cach ~0.17 m < 0.3); 4.32x1.70x1.43 trong Bang 4.3
+lo5,s01f40,p29,Pedestrian,2,P4,Y,E6,nang,le,N,pp_id=634; LiDAR co cot diem manh (~0.2 m) cao tu -1.31 den 1.97 m (~3.3 m) canh dai thap -1.4..-0.8 m -> giong cot/than cay; cam01+cam03 khong thay nguoi; day box -1.29 vs dat ~-1.5 (cach ~0.2 m); L 0.97 > 0.9 (E3 nhe); pp_score trong
+lo5,s02f33,p18,Pedestrian,2,P4,Y,E6,nang,le,N,pp_id=124 score 0.41; 68 diem; cot manh tu -0.41 den 4.42 m (phan duoi bi lan can/bui che); cam05 khong thay nguoi; day box -0.85 vs dat ~-1.75 -> bay ~0.9 m (E2); kich thuoc 0.90x0.69x1.88 trong Bang 4.3
+lo5,s02f33,p4,Pedestrian,2,P4,Y,E3,chinh,le,N,pp_id=611 score 0.21; xa 48 m; chi 13 diem tu 0.5 den 2 m tren mat dat; camera khong phu vi tri nay -> chua du bang chung la box ma; L 1.43 > 0.9 (E3); day cach dat ~0.4 m; truong warn tren server dang la 'l' (khong phai P4 ghi)
+lo5,s05f19,p7,Pedestrian,2,P4,Y,E2,chinh,le,N,pp_id=885 score trong; 25 diem thua tu 0.75 den 2 m tren mat dat (co the la nguoi sau bui cay hoac tan la); khong phai cot cao; cam05 bi hang rao cay che -> chua ket luan duoc co phai nguoi; dat doc -1.5..-2.2 nen box cach dat 0.25-0.9 m; L 1.21 > 0.9
+lo6,s01f43,p13,Cyclist,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f43,p14,Car,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f43,p15,Cyclist,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f43,p18,Car,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f43,p2,Car,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f43,p20,Cyclist,vong2,P2,Y,E1,nang,box,Y,sua yaw va kich thuoc
+lo6,s01f43,p21,Car,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f43,p22,Cyclist,vong2,P2,Y,E1,nang,box,Y,sua yaw (lech > 90 do)
+lo6,s01f43,p24,Car,vong2,P2,Y,E1,nang,box,Y,"sua yaw,  kich thuoc,  tam"
+lo6,s01f43,p25,Car,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f43,p26,Car,vong2,P2,Y,E1,nang,box,Y,sua yaw (lech > 90 do)
+lo6,s01f43,p28,Cyclist,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f43,p29,Car,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f43,p32,Cyclist,vong2,P2,Y,E1,nang,box,Y,sua yaw (lech > 90 do)
+lo6,s01f43,p33,Car,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f43,p4,Cyclist,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f43,p5,Cyclist,vong2,P2,Y,E1,nang,box,Y,sua yaw (lech > 90 do)
+lo6,s01f43,p7,Cyclist,vong2,P2,Y,E1,nang,box,Y,sua yaw (lech > 90 do)
+lo6,s01f43,p8,Cyclist,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f43,p9,Car,vong2,P2,Y,E6,nang,box,Y,xoa box ma
+lo6,s01f56,p16,Car,vong2,P2,Y,E1,nang,box,Y,"sua yaw,  kich thuoc"
+lo6,s01f56,p20,Pedestrian,vong2,P2,Y,E4,nang,box,Y,sua class
+lo6,s01f56,p29,Cyclist,vong2,P2,Y,E1,nang,box,Y,sua yaw (lech > 90 do)
+lo6,s01f56,p35,Car,vong2,P2,Y,E1,nang,box,Y,"sua yaw,  kich thuoc"
+lo6,s01f56,p40,Car,vong2,P2,Y,E1,nang,box,Y,sua yaw (lech > 90 do)
+lo6,s02f34,p27,Car,vong2,P2,Y,E4,nang,box,Y,sua class
+lo6,s04f47,p1,Car,vong2,P2,Y,E4,nang,box,Y,sua class
+lo6,s05f41,p8,Car,vong2,P2,Y,E1,nang,box,Y,"sua yaw,  kich thuoc"

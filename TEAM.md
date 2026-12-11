@@ -1,7 +1,7 @@
 # TEAM · Day 25
 
-- Mã nhóm:
-- Lớp:
+- Mã nhóm: N001
+- Lớp: K5
 
 Mỗi người có một mã vai `P1` … `P5`; dùng đúng mã này trong mọi nhật ký. T4 có 3 vòng, sau mỗi vòng lô chuyển sang người kế tiếp, nên mỗi lô qua 3 người. `lo1` … `lo6` trong bảng là 6 lô; số lô trong ô là lô bạn phụ trách ở vòng đó.
 
@@ -11,19 +11,14 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| 202604065 | Trần Trọng Thái | P1 | Vòng 1 đọc báo cáo script lo1, lo2; vòng 2 mở box và sửa lo6; vòng 3 xác minh lo5 |
+| 202603343 | Phạm Duy Thanh | P2 | Vòng 1 đọc báo cáo script lo3, lo4; vòng 2 mở box và sửa lo1, lo2; vòng 3 xác minh lo6 |
+| 202603233 | Nguyễn Thị Hương Giang | P3 | Vòng 1 đọc báo cáo script lo5; vòng 2 mở box và sửa lo3, lo4; vòng 3 xác minh lo1, lo2 |
+| 202603326 | Nguyễn Ngọc Đức | P4 | Vòng 1 đọc báo cáo script lo6; vòng 2 mở box và sửa lo5; vòng 3 xác minh lo3, lo4 |
 
 ## Chia vòng
 
-**Nhóm 3 người**
-
-| Vòng | P1 | P2 | P3 |
-| --- | --- | --- | --- |
-| 1 · Đọc báo cáo script | lo1, lo2 | lo3, lo4 | lo5, lo6 |
-| 2 · Mở box và sửa | lo5, lo6 | lo1, lo2 | lo3, lo4 |
-| 3 · Xác minh sau sửa | lo3, lo4 | lo5, lo6 | lo1, lo2 |
-
-**Nhóm 4 người**
+Nhóm có **4 người**, dùng bảng dưới đây.
 
 | Vòng | P1 | P2 | P3 | P4 |
 | --- | --- | --- | --- | --- |
@@ -31,13 +26,7 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | 2 · Mở box và sửa | lo6 | lo1, lo2 | lo3, lo4 | lo5 |
 | 3 · Xác minh sau sửa | lo5 | lo6 | lo1, lo2 | lo3, lo4 |
 
-**Nhóm 5 người**
-
-| Vòng | P1 | P2 | P3 | P4 | P5 |
-| --- | --- | --- | --- | --- | --- |
-| 1 · Đọc báo cáo script | lo1, lo2 | lo3 | lo4 | lo5 | lo6 |
-| 2 · Mở box và sửa | lo6 | lo1, lo2 | lo3 | lo4 | lo5 |
-| 3 · Xác minh sau sửa | lo5 | lo6 | lo1, lo2 | lo3 | lo4 |
+Mã vai: `P1` Thái · `P2` Thanh · `P3` Giang · `P4` Đức.
 
 | Vai trò | Thành viên |
 | --- | --- |
@@ -45,6 +34,5 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | Phụ trách script: `batch_checks.py`, `fix_lot.py` | |
 | Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | |
 | Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | |
-| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | |
 
 Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.

@@ -1,0 +1,237 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+6 0 obj
+<< /Length 1428 >>
+stream
+0.93 0.93 0.93 rg 0 525 842 70 re f 0 0 0 rg
+BT /F2 20 Tf 45 550 Td (1 · BAI toan va du lieu) Tj ET
+0.6 0.6 0.6 RG 0.7 w 40 525 m 802 525 l S 0 0 0 RG
+BT /F1 13 Tf 60 500 Td (- 6 lo \(lo1 ... lo6\): LiDAR, anh camera, calib, pre-label cua model 3D.) Tj ET
+BT /F1 13 Tf 60 478 Td (- Muc tieu: kiem dinh nhan pre-label, sua, va quyet dinh Release / Hold / Rework.) Tj ET
+BT /F1 13 Tf 60 456 Td (- Ngan sach 40 luot mo box cho ca nhom; QC 60 box o T6 khong tinh luot.) Tj ET
+BT /F1 13 Tf 60 420 Td (- Nhom N001, 4 nguoi, vai P1 Thai, P2 Thanh, P3 Giang, P4 Duc.) Tj ET
+BT /F1 13 Tf 60 398 Td (- Moi lo di qua 3 vong: doc bao cao script, sua box, xac minh sau sua.) Tj ET
+BT /F2 8.5 Tf 64 340 Td (Vong) Tj ET
+BT /F2 8.5 Tf 214 340 Td (P1) Tj ET
+BT /F2 8.5 Tf 364 340 Td (P2) Tj ET
+BT /F2 8.5 Tf 514 340 Td (P3 / P4) Tj ET
+0.6 0.6 0.6 RG 0.7 w 60 336 m 660 336 l S 0 0 0 RG
+BT /F1 8.5 Tf 64 322 Td (1 doc bao cao) Tj ET
+BT /F1 8.5 Tf 214 322 Td (lo1, lo2) Tj ET
+BT /F1 8.5 Tf 364 322 Td (lo3, lo4) Tj ET
+BT /F1 8.5 Tf 514 322 Td (P3 lo5) Tj ET
+BT /F1 8.5 Tf 64 304 Td (2 sua box) Tj ET
+BT /F1 8.5 Tf 214 304 Td (lo6) Tj ET
+BT /F1 8.5 Tf 364 304 Td (lo1, lo2) Tj ET
+BT /F1 8.5 Tf 514 304 Td (P3 lo3, lo4) Tj ET
+BT /F1 8.5 Tf 64 286 Td (3 xac minh) Tj ET
+BT /F1 8.5 Tf 214 286 Td (lo5) Tj ET
+BT /F1 8.5 Tf 364 286 Td (lo6) Tj ET
+BT /F1 8.5 Tf 514 286 Td (P3 lo1, lo2) Tj ET
+BT /F1 9 Tf 45 28 Td (Nhom N001 · Day 25 · Batch Audit) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+8 0 obj
+<< /Length 1926 >>
+stream
+0.93 0.93 0.93 rg 0 525 842 70 re f 0 0 0 rg
+BT /F2 20 Tf 45 550 Td (2 · Chan doan: loi nao lap lai o ca 6 lo) Tj ET
+0.6 0.6 0.6 RG 0.7 w 40 525 m 802 525 l S 0 0 0 RG
+BT /F1 13 Tf 60 500 Td (- 516 co tren 6 lo: E2 = 400, E3 = 66, E6 = 50.) Tj ET
+BT /F1 13 Tf 60 478 Td (- E2 \(day box lech mat dat > 0.3 m\) chiem 78%: loi he thong, khong phai loi le.) Tj ET
+BT /F1 13 Tf 60 456 Td (- O moi lo, day box trung vi CAO hon mat dat tham chieu.) Tj ET
+BT /F2 8.5 Tf 64 400 Td (Lo) Tj ET
+BT /F2 8.5 Tf 164 400 Td (Co sau sua) Tj ET
+BT /F2 8.5 Tf 304 400 Td (Chi so chinh) Tj ET
+BT /F2 8.5 Tf 444 400 Td (Nhan xet) Tj ET
+0.6 0.6 0.6 RG 0.7 w 60 396 m 580 396 l S 0 0 0 RG
+BT /F1 8.5 Tf 64 383 Td (lo1) Tj ET
+BT /F1 8.5 Tf 164 383 Td (L-Z) Tj ET
+BT /F1 8.5 Tf 304 383 Td (base Car -1.62 \(ref -1.74\)) Tj ET
+BT /F1 8.5 Tf 444 383 Td (lech len tren) Tj ET
+BT /F1 8.5 Tf 64 366 Td (lo2) Tj ET
+BT /F1 8.5 Tf 164 366 Td (L-SIZE) Tj ET
+BT /F1 8.5 Tf 304 366 Td (Car trong Bang 4.3: 50.8%) Tj ET
+BT /F1 8.5 Tf 444 366 Td (kich thuoc) Tj ET
+BT /F1 8.5 Tf 64 349 Td (lo3) Tj ET
+BT /F1 8.5 Tf 164 349 Td (L-SIZE) Tj ET
+BT /F1 8.5 Tf 304 349 Td (Car trong Bang 4.3: 71.4%) Tj ET
+BT /F1 8.5 Tf 444 349 Td (da sua yaw) Tj ET
+BT /F1 8.5 Tf 64 332 Td (lo4) Tj ET
+BT /F1 8.5 Tf 164 332 Td (L-SIZE) Tj ET
+BT /F1 8.5 Tf 304 332 Td (Car trong Bang 4.3: 16.7%) Tj ET
+BT /F1 8.5 Tf 444 332 Td (te nhat) Tj ET
+BT /F1 8.5 Tf 64 315 Td (lo5) Tj ET
+BT /F1 8.5 Tf 164 315 Td (L-SIZE) Tj ET
+BT /F1 8.5 Tf 304 315 Td (Car trong Bang 4.3: 69.1%) Tj ET
+BT /F1 8.5 Tf 444 315 Td (con E6) Tj ET
+BT /F1 8.5 Tf 64 298 Td (lo6) Tj ET
+BT /F1 8.5 Tf 164 298 Td (L-YAW) Tj ET
+BT /F1 8.5 Tf 304 298 Td (Cyclist nguoc 10/27 = 0.37) Tj ET
+BT /F1 8.5 Tf 444 298 Td (nguong 0.30) Tj ET
+BT /F1 13 Tf 60 220 Td (- Ket luan: nguyen nhan goc la model, khong phai cam bien \(lech cung chieu, khong ngau nhien\).) Tj ET
+BT /F1 9 Tf 45 28 Td (Nhom N001 · Day 25 · Batch Audit) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+10 0 obj
+<< /Length 1713 >>
+stream
+0.93 0.93 0.93 rg 0 525 842 70 re f 0 0 0 rg
+BT /F2 20 Tf 45 550 Td (3 · Sua gi va ket qua) Tj ET
+0.6 0.6 0.6 RG 0.7 w 40 525 m 802 525 l S 0 0 0 RG
+BT /F1 13 Tf 60 500 Td (- 40 luot mo box \(dung ngan sach\), 25 phep sua trong fix_log.csv.) Tj ET
+BT /F1 13 Tf 60 478 Td (- Vi du lo6: day box Car -1.23 -> -1.68 m \(tham chieu -1.74\), ca 6 frame ve quanh -1.75.) Tj ET
+BT /F1 13 Tf 60 456 Td (- So co tren 6 lo: 516 -> 379.) Tj ET
+BT /F2 8.5 Tf 64 400 Td (Lo) Tj ET
+BT /F2 8.5 Tf 224 400 Td (Phep sua) Tj ET
+BT /F2 8.5 Tf 344 400 Td (Box mo) Tj ET
+BT /F2 8.5 Tf 464 400 Td (Co con lai) Tj ET
+0.6 0.6 0.6 RG 0.7 w 60 396 m 580 396 l S 0 0 0 RG
+BT /F1 8.5 Tf 64 383 Td (lo1) Tj ET
+BT /F1 8.5 Tf 224 383 Td (2) Tj ET
+BT /F1 8.5 Tf 344 383 Td (3) Tj ET
+BT /F1 8.5 Tf 464 383 Td (L-Z) Tj ET
+BT /F1 8.5 Tf 64 366 Td (lo2) Tj ET
+BT /F1 8.5 Tf 224 366 Td (1) Tj ET
+BT /F1 8.5 Tf 344 366 Td (3) Tj ET
+BT /F1 8.5 Tf 464 366 Td (L-SIZE) Tj ET
+BT /F1 8.5 Tf 64 349 Td (lo3) Tj ET
+BT /F1 8.5 Tf 224 349 Td (8) Tj ET
+BT /F1 8.5 Tf 344 349 Td (0 \(ghi N\)) Tj ET
+BT /F1 8.5 Tf 464 349 Td (L-SIZE) Tj ET
+BT /F1 8.5 Tf 64 332 Td (lo4) Tj ET
+BT /F1 8.5 Tf 224 332 Td (10) Tj ET
+BT /F1 8.5 Tf 344 332 Td (0 \(ghi N\)) Tj ET
+BT /F1 8.5 Tf 464 332 Td (L-SIZE) Tj ET
+BT /F1 8.5 Tf 64 315 Td (lo5) Tj ET
+BT /F1 8.5 Tf 224 315 Td (2) Tj ET
+BT /F1 8.5 Tf 344 315 Td (6) Tj ET
+BT /F1 8.5 Tf 464 315 Td (L-SIZE) Tj ET
+BT /F1 8.5 Tf 64 298 Td (lo6) Tj ET
+BT /F1 8.5 Tf 224 298 Td (2) Tj ET
+BT /F1 8.5 Tf 344 298 Td (28) Tj ET
+BT /F1 8.5 Tf 464 298 Td (L-YAW) Tj ET
+BT /F1 13 Tf 60 250 Td (- Ngan sach da cat tu 51 luot du lieu goc xuong 40, chia deu moi lo co bang chung.) Tj ET
+BT /F1 9 Tf 45 28 Td (Nhom N001 · Day 25 · Batch Audit) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+12 0 obj
+<< /Length 2310 >>
+stream
+0.93 0.93 0.93 rg 0 525 842 70 re f 0 0 0 rg
+BT /F2 20 Tf 45 550 Td (4 · QC 60 box va quyet dinh) Tj ET
+0.6 0.6 0.6 RG 0.7 w 40 525 m 802 525 l S 0 0 0 RG
+BT /F1 13 Tf 60 505 Td (- Mau rut bang seed random.seed\("N001"\) tren BAN CUOI ket-qua/lo<n>_fixed.json.) Tj ET
+BT /F1 13 Tf 60 483 Td (- Ket qua 60 box: OK 29, E3 13, E6 10, E4 3, E7 2, E8 2, E2 1.) Tj ET
+BT /F2 8.5 Tf 64 430 Td (Lo) Tj ET
+BT /F2 8.5 Tf 154 430 Td (n) Tj ET
+BT /F2 8.5 Tf 224 430 Td (nang) Tj ET
+BT /F2 8.5 Tf 294 430 Td (chinh) Tj ET
+BT /F2 8.5 Tf 384 430 Td (Ti le chinh) Tj ET
+BT /F2 8.5 Tf 494 430 Td (Quyet dinh) Tj ET
+0.6 0.6 0.6 RG 0.7 w 60 426 m 600 426 l S 0 0 0 RG
+BT /F1 8.5 Tf 64 413 Td (lo1) Tj ET
+BT /F1 8.5 Tf 154 413 Td (13) Tj ET
+BT /F1 8.5 Tf 224 413 Td (1) Tj ET
+BT /F1 8.5 Tf 294 413 Td (2) Tj ET
+BT /F1 8.5 Tf 384 413 Td (0.231) Tj ET
+BT /F1 8.5 Tf 494 413 Td (Release) Tj ET
+BT /F1 8.5 Tf 64 396 Td (lo2) Tj ET
+BT /F1 8.5 Tf 154 396 Td (9) Tj ET
+BT /F1 8.5 Tf 224 396 Td (0) Tj ET
+BT /F1 8.5 Tf 294 396 Td (4) Tj ET
+BT /F1 8.5 Tf 384 396 Td (0.444) Tj ET
+BT /F1 8.5 Tf 494 396 Td (Release) Tj ET
+BT /F1 8.5 Tf 64 379 Td (lo3) Tj ET
+BT /F1 8.5 Tf 154 379 Td (8) Tj ET
+BT /F1 8.5 Tf 224 379 Td (1) Tj ET
+BT /F1 8.5 Tf 294 379 Td (0) Tj ET
+BT /F1 8.5 Tf 384 379 Td (0.125) Tj ET
+BT /F1 8.5 Tf 494 379 Td (Release) Tj ET
+BT /F1 8.5 Tf 64 362 Td (lo4) Tj ET
+BT /F1 8.5 Tf 154 362 Td (8) Tj ET
+BT /F1 8.5 Tf 224 362 Td (0) Tj ET
+BT /F1 8.5 Tf 294 362 Td (3) Tj ET
+BT /F1 8.5 Tf 384 362 Td (0.375) Tj ET
+BT /F1 8.5 Tf 494 362 Td (Rework) Tj ET
+BT /F1 8.5 Tf 64 345 Td (lo5) Tj ET
+BT /F1 8.5 Tf 154 345 Td (10) Tj ET
+BT /F1 8.5 Tf 224 345 Td (1) Tj ET
+BT /F1 8.5 Tf 294 345 Td (1) Tj ET
+BT /F1 8.5 Tf 384 345 Td (0.200) Tj ET
+BT /F1 8.5 Tf 494 345 Td (Release) Tj ET
+BT /F1 8.5 Tf 64 328 Td (lo6) Tj ET
+BT /F1 8.5 Tf 154 328 Td (12) Tj ET
+BT /F1 8.5 Tf 224 328 Td (3) Tj ET
+BT /F1 8.5 Tf 294 328 Td (1) Tj ET
+BT /F1 8.5 Tf 384 328 Td (0.333) Tj ET
+BT /F1 8.5 Tf 494 328 Td (Release) Tj ET
+BT /F1 13 Tf 60 270 Td (- lo4 la Rework: 5/8 box sai kich thuoc \(E3\), Car trong Bang 4.3 chi 16.7%.) Tj ET
+BT /F1 13 Tf 60 248 Td (- 5 lo con lai Release: ti le loi chinh thap, E6 lap lai o box xa.) Tj ET
+BT /F1 13 Tf 60 226 Td (- Nguyen nhan goc ca 6 lo: model.) Tj ET
+BT /F1 9 Tf 45 28 Td (Nhom N001 · Day 25 · Batch Audit) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+14 0 obj
+<< /Length 823 >>
+stream
+0.93 0.93 0.93 rg 0 525 842 70 re f 0 0 0 rg
+BT /F2 20 Tf 45 550 Td (5 · Dieu nhom bo sot) Tj ET
+0.6 0.6 0.6 RG 0.7 w 40 525 m 802 525 l S 0 0 0 RG
+BT /F1 13 Tf 60 505 Td (- E6 o box xa: chua phan biet box ma that va vat bi che thua diem \(10 box trong QC\).) Tj ET
+BT /F1 13 Tf 60 483 Td (- lo2 s04f12 p17: CVAT da doi Truck -> Car nhung file cuoi van la Truck.) Tj ET
+BT /F1 13 Tf 60 461 Td (- Khoang cach >= 50 m: khong co box nao bi gan co, nhung cung chua soi.) Tj ET
+BT /F1 13 Tf 60 439 Td (- occluded: pre-label luon de 0 nen loi E8 khong duoc script kiem.) Tj ET
+BT /F1 13 Tf 60 395 Td (- Neu lam lai: do day box theo tung frame thay vi trung vi ca lo,) Tj ET
+BT /F1 13 Tf 60 373 Td (  va kiem kich thuoc Car theo khoang cach vi Car xa bi co nho.) Tj ET
+BT /F1 9 Tf 45 28 Td (Nhom N001 · Day 25 · Batch Audit) Tj ET
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000141 00000 n 
+0000000211 00000 n 
+0000000286 00000 n 
+0000000422 00000 n 
+0000001902 00000 n 
+0000002038 00000 n 
+0000004016 00000 n 
+0000004152 00000 n 
+0000005918 00000 n 
+0000006056 00000 n 
+0000008419 00000 n 
+0000008557 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+9432
+%%EOF

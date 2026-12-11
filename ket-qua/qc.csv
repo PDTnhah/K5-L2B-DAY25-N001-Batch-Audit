@@ -1,0 +1,61 @@
+lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f29,p10,Car,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,E7,chinh,"cần xem: 49 điểm trong box nhưng ~1900 điểm trên đất sát bên; đám điểm nằm lệch 1 phía (v -2.3..-0.7 m, nửa rộng box 0.91) -> box lệch khỏi xe ~1 m hoặc box ma"
+lo1,s01f29,p21,Car,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,OK,,94 điểm; đáy -0.29 m so mặt đất (<0.3); tâm khớp (lệch ngang 0.2 m)
+lo1,s01f29,p24,Car,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,E3,nhe,w 1.66 < 1.7 (Bảng 4.3); 1068 điểm; đáy +0.18; đỉnh khớp
+lo1,s01f59,p36,Cyclist,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,OK,,38 m; 21 điểm; tâm lệch 0.28 m; mặt đất quá thưa không đo được
+lo1,s01f59,p39,Cyclist,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,OK,,219 điểm; đáy +0.15; đỉnh điểm 1.92 vs đỉnh box 1.95
+lo1,s03f21,p18,Car,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,E3,nhe,"cần xem: w 1.696 < 1.7; 43 m 21 điểm; đáy -2.40 thấp hơn mặt đất lô (~-1.63) -> có thể E2, xem view bên"
+lo1,s03f21,p30,Pedestrian,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,OK,,34 điểm; đáy +0.24; tâm khớp 0.08 m
+lo1,s03f49,p7,Cyclist,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,OK,,507 điểm; đáy -0.16; đỉnh và tâm khớp
+lo1,s03f49,p10,Car,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,E6,nang,cần xem: 18 m mà chỉ 1 điểm trong box và 1 điểm trên đất trong 1.5 m quanh box; l 3.57 w 1.53 ngoài Bảng 4.3 -> box ma trừ khi bị che hoàn toàn
+lo1,s03f49,p22,Car,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,E3,nhe,cần xem: w 1.68 < 1.7; 40 m 13 điểm; quanh box nhiều vật; tâm điểm xa hơn tâm box 1.4 m (có thể E7)
+lo1,s03f49,p33,Cyclist,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,OK,,cần xem: cờ E2 (đáy -0.43) nhiều khả năng do mặt đất lẫn vật cao bên cạnh (đỉnh 2.36 m); xem view bên
+lo1,s05f39,p14,Car,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,E6,chinh,cần xem: 33 m chỉ 2 điểm trên mặt đất trong box; đáy -0.58 dưới mặt đất -> box ma hoặc xe bị che
+lo1,s05f39,p24,Cyclist,47dac2ca1241f58ff0bc95ada913123449527c82337947ca4f29c16c6e5ee6d4,P2,OK,,312 điểm; đáy +0.14; đỉnh khớp 1.85
+lo2,s01f05,p22,Car,4a1ebe30fadea94ada10329b957ed19d07e64364ff55527ab0e65ce6a02f1f53,P2,E3,nhe,w 2.15 > 2.1 (Bảng 4.3); h 1.93 cao hơn đỉnh điểm ~0.2 m; 36 m
+lo2,s01f44,p6,Cyclist,4a1ebe30fadea94ada10329b957ed19d07e64364ff55527ab0e65ce6a02f1f53,P2,E3,chinh,h 1.10 < 1.4 và l 1.46 < 1.6 dù đã scale_h 1.19; đáy nổi +0.39 m (cũng E2); đám điểm cao 1.41 m
+lo2,s01f44,p19,Cyclist,4a1ebe30fadea94ada10329b957ed19d07e64364ff55527ab0e65ce6a02f1f53,P2,OK,,397 điểm; đáy +0.05; box cao hơn đỉnh điểm 0.27 m
+lo2,s02f22,p10,Car,4a1ebe30fadea94ada10329b957ed19d07e64364ff55527ab0e65ce6a02f1f53,P2,E7,chinh,"cần xem: 37 m 20 điểm; đám điểm nằm hẳn 1 phía (v +0.3..+2.0 m, nửa rộng 0.91) -> tâm lệch ~1 m"
+lo2,s04f12,p17,Truck,4a1ebe30fadea94ada10329b957ed19d07e64364ff55527ab0e65ce6a02f1f53,P2,E4,chinh,gán Truck nhưng 4.35x1.89x1.68 m và đám điểm cao 1.63 m -> cỡ xe con; trong CVAT box này đã được đổi sang Car nhưng file cuối vẫn là Truck
+lo2,s05f28,p12,Pedestrian,4a1ebe30fadea94ada10329b957ed19d07e64364ff55527ab0e65ce6a02f1f53,P2,OK,,73 điểm; đáy +0.04; khớp
+lo2,s05f28,p20,Pedestrian,4a1ebe30fadea94ada10329b957ed19d07e64364ff55527ab0e65ce6a02f1f53,P2,OK,,31 điểm; đáy +0.28 (<0.3); tâm khớp
+lo2,s05f28,p25,Car,4a1ebe30fadea94ada10329b957ed19d07e64364ff55527ab0e65ce6a02f1f53,P2,E3,chinh,w 2.36 > 2.1 (Bảng 4.3) trong khi đám điểm rộng ~1.65 m; box cao hơn đỉnh điểm ~0.3 m
+lo2,s05f28,p28,Cyclist,4a1ebe30fadea94ada10329b957ed19d07e64364ff55527ab0e65ce6a02f1f53,P2,OK,,92 điểm; đáy -0.01; khớp
+lo3,s01f33,p1,Pedestrian,77f861f7ad389225369c00a8a648df022bb3bd816aaf0f3474793333ca2629cd,P3,E6,nang,pp_id 735. Cam07 và cam08 cho thấy hộp ôm cụm bảng và bồn cây. Người đi bộ nằm ngoài hộp.
+lo3,s01f33,p6,Car,77f861f7ad389225369c00a8a648df022bb3bd816aaf0f3474793333ca2629cd,P3,OK,,"pp_id 377. Xe trắng khớp hộp và hướng trên cam01/cam06. Đáy cách mặt đường ước lượng 0,01 m."
+lo3,s03f45,p10,Car,77f861f7ad389225369c00a8a648df022bb3bd816aaf0f3474793333ca2629cd,P3,OK,,"pp_id 752. Xe phía trước che vị trí hộp trên cam01/cam03. Có 13 điểm LiDAR trong hộp, kích thước đạt. Hướng đầu xe khó xác minh do bị che."
+lo3,s04f59,p5,Car,77f861f7ad389225369c00a8a648df022bb3bd816aaf0f3474793333ca2629cd,P3,OK,,pp_id 290. Cam03 cho thấy đuôi xe trắng nằm trong hộp. Kích thước và đáy phù hợp.
+lo3,s04f59,p7,Car,77f861f7ad389225369c00a8a648df022bb3bd816aaf0f3474793333ca2629cd,P3,OK,,pp_id 520. Cam07 cho thấy thân xe SUV khớp hộp và chiều đầu xe. Mặt cắt LiDAR xác nhận đáy sát đường.
+lo3,s04f59,p9,Cyclist,77f861f7ad389225369c00a8a648df022bb3bd816aaf0f3474793333ca2629cd,P3,OK,,"pp_id 278. Cam03/cam01 cho thấy người đi xe theo chiều lưu thông. Kích thước đạt và đáy cách đất ước lượng 0,05 m."
+lo3,s05f12,p5,Car,77f861f7ad389225369c00a8a648df022bb3bd816aaf0f3474793333ca2629cd,P3,OK,,"pp_id 591. Cam08 cho thấy xe trắng bị người đi bộ che một phần. Kích thước đạt, đáy cách đất ước lượng 0,06 m."
+lo3,s05f12,p20,Car,77f861f7ad389225369c00a8a648df022bb3bd816aaf0f3474793333ca2629cd,P3,OK,,"pp_id 155. Cam09 cho thấy đầu xe sẫm màu đúng hướng hộp. Kích thước đạt, đáy lệch đất ước lượng 0,12 m."
+lo4,s02f06,p4,Cyclist,935e162ffe57cb5fc413003166b218fb93292a02a8bfc8b8ed5031e0ef51d0eb,P3,OK,,"pp_id 584. Cam06/cam05 hỗ trợ nhãn Cyclist. Kích thước đạt, đáy lệch đất ước lượng 0,10 m."
+lo4,s02f06,p13,Car,935e162ffe57cb5fc413003166b218fb93292a02a8bfc8b8ed5031e0ef51d0eb,P3,E3,nhe,"pp_id 394. Xe đỏ trên cam09/cam05. Hộp dài 3,49 m và rộng 1,57 m, dưới ngưỡng 3,80 m và 1,70 m."
+lo4,s02f27,p2,Car,935e162ffe57cb5fc413003166b218fb93292a02a8bfc8b8ed5031e0ef51d0eb,P3,E8,nhe,pp_id 503. Lan can và xe khác che một phần thân xe trên cam05/cam09. Bản xuất có occluded=0.
+lo4,s02f27,p6,Car,935e162ffe57cb5fc413003166b218fb93292a02a8bfc8b8ed5031e0ef51d0eb,P3,E3,chinh,"pp_id 324. Hộp 3,54 × 1,49 × 1,26 m, cả ba chiều dưới Bảng 4.3. Cam01 và LiDAR cho thấy hộp ôm thiếu thân xe."
+lo4,s04f07,p9,Car,935e162ffe57cb5fc413003166b218fb93292a02a8bfc8b8ed5031e0ef51d0eb,P3,E3,chinh,"pp_id 611. Xe đỏ bị che một phần ở cam09. Hộp 3,44 × 1,38 × 1,27 m, bề rộng thấp hơn ngưỡng khoảng 19%."
+lo4,s04f07,p15,Car,935e162ffe57cb5fc413003166b218fb93292a02a8bfc8b8ed5031e0ef51d0eb,P3,E8,nhe,"pp_id 937. Lan can che phần dưới xe trắng trên cam09/cam05, nhưng occluded=0. Hộp cũng hơi thấp (1,33 m)."
+lo4,s04f27,p4,Car,935e162ffe57cb5fc413003166b218fb93292a02a8bfc8b8ed5031e0ef51d0eb,P3,E3,chinh,"pp_id 308. Cam03 xác nhận xe sedan. Hộp dài 3,37 m, thiếu 0,43 m so với cận dưới Bảng 4.3."
+lo4,s05f09,p7,Car,935e162ffe57cb5fc413003166b218fb93292a02a8bfc8b8ed5031e0ef51d0eb,P3,E3,nhe,"pp_id 377. Cam03/cam01 xác nhận xe trắng. Hộp cao 1,29 m, dưới ngưỡng 1,40 m."
+lo5,s01f18,p10,Car,2ed4c4b3fa1a081cef7371451310441ab0afc4f4a92e3a9e1fbc3b2c067628b5,P4,E6,chinh,pp_id=686 | 1 diem LiDAR | day-dat +0.01 m | W 1.69 < 1.7 | xa 34 m
+lo5,s01f18,p12,Pedestrian,2ed4c4b3fa1a081cef7371451310441ab0afc4f4a92e3a9e1fbc3b2c067628b5,P4,E2,nhe,pp_id=856 | 23 diem | day-dat -0.45 m (chim)
+lo5,s01f40,p26,Cyclist,2ed4c4b3fa1a081cef7371451310441ab0afc4f4a92e3a9e1fbc3b2c067628b5,P4,OK,,pp_id=632 | 91 diem | day-dat -0.20 m
+lo5,s02f33,p3,Car,2ed4c4b3fa1a081cef7371451310441ab0afc4f4a92e3a9e1fbc3b2c067628b5,P4,E6,nhe,pp_id=917 | 3 diem | day-dat -0.69 m (chim)
+lo5,s02f33,p8,Car,2ed4c4b3fa1a081cef7371451310441ab0afc4f4a92e3a9e1fbc3b2c067628b5,P4,OK,,pp_id=545 | 244 diem | day-dat +0.27 m (sat nguong 0.3)
+lo5,s02f33,p17,Car,2ed4c4b3fa1a081cef7371451310441ab0afc4f4a92e3a9e1fbc3b2c067628b5,P4,E6,nhe,pp_id=962 | tam cach goc LiDAR 0.4 m (trung xe thu du lieu) | 588 diem | day-dat +0.43 m | W 1.63 < 1.7m
+lo5,s02f33,p27,Cyclist,2ed4c4b3fa1a081cef7371451310441ab0afc4f4a92e3a9e1fbc3b2c067628b5,P4,E4,nhe,pp_id=861 | 86 diem | day-dat +0.26 m (sat nguong 0.3) | co Car p9 cach 1.6 m
+lo5,s04f13,p17,Car,2ed4c4b3fa1a081cef7371451310441ab0afc4f4a92e3a9e1fbc3b2c067628b5,P4,OK,,pp_id=440 | 333 diem | day-dat 0.00 m | kich thuoc trong Bang 4.3 -> so lieu khong bao loi + kiem huong
+lo5,s04f13,p22,Car,2ed4c4b3fa1a081cef7371451310441ab0afc4f4a92e3a9e1fbc3b2c067628b5,P4,E3,nang,pp_id=694 | 38 diem | day-dat +0.41 m | L 3.72 < 3.8 + W 1.67 < 1.7 | xa 41 m
+lo5,s04f58,p11,Car,2ed4c4b3fa1a081cef7371451310441ab0afc4f4a92e3a9e1fbc3b2c067628b5,P4,E6,nhe,pp_id=687 | tam cach goc LiDAR 1.1 m (trung xe thu du lieu) | 311 diem | day-dat -0.09 m
+lo6,s01f43,p10,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E3,nhe,
+lo6,s01f43,p34,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,OK,,
+lo6,s01f56,p10,Cyclist,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E6,nang,
+lo6,s01f56,p18,Cyclist,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E6,nang,
+lo6,s01f56,p19,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,OK,,
+lo6,s01f56,p31,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,OK,,
+lo6,s01f56,p38,Cyclist,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E4,chinh,
+lo6,s02f34,p16,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,OK,,
+lo6,s02f34,p24,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,E6,nang,
+lo6,s03f57,p16,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,OK,,
+lo6,s03f57,p27,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,OK,,
+lo6,s04f47,p13,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P1,OK,,

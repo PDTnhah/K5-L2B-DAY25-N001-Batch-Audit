@@ -1,0 +1,77 @@
+{
+  "group": "N001",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "Car, Cyclist",
+      "fix": {
+        "dz": -0.12
+      },
+      "evidence": "median_base_car -1.622 so với -1.74 (n=142); median_base_cyclist -1.463 so với -1.56 (n=69); sau sửa vẫn lệch lên trên | QC: 13 box: 1 nang, 2 chinh, ti le loi chinh 0.231, lap E6 2/13",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 3,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {},
+      "evidence": "inside_4_3_car 0.508 (n=61) so với tham chiếu 0.577; median_l_car 4.386, median_h_truck 1.957 với scale_w_truck 1.237 | QC: 9 box: 0 nang, 4 chinh, ti le 0.444, lap E3 2/9",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 3,
+      "final_file": "lo2_fixed.json"
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "yaw": "quay lại đúng hướng"
+      },
+      "evidence": "trước sửa L-YAW; sau sửa inside_4_3_car 0.714 (n từ 183 xuống 99 box) | QC: 8 box: 1 nang, 0 chinh, ti le 0.125, lap E6 1/8",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 0,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {},
+      "evidence": "inside_4_3_car 0.167 (n=72) so với tham chiếu 0.577; median_l_car 3.832, median_w_car 1.634, median_h_car 1.422 | QC: 8 box: 0 nang, 3 chinh, ti le 0.375, lap E3 3/8",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 0,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car, Pedestrian",
+      "fix": {},
+      "evidence": "inside_4_3_car 0.691; 3 cờ E6 trên Pedestrian (cột điểm cao ~3.3 m, camera không thấy người) | QC: 10 box: 1 nang, 1 chinh, ti le 0.2, lap E6 1/10",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 6,
+      "final_file": "lo5_fixed.json"
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "dz": -0.55
+      },
+      "evidence": "reversed_ratio_cyclist 0.37 (10/27) so với ngưỡng 0.30, các class khác 0.194; đáy box Car trước sửa -1.23 so với -1.74, sau sửa -1.68 | QC: 12 box: 3 nang, 1 chinh, ti le 0.333, lap E6 3/12",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 28,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}
